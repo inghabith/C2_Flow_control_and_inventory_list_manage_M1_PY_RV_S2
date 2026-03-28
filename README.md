@@ -1,4 +1,4 @@
-# 🛒 Automation of a Store's Daily Sales Records
+# 🛒 Inventory Flow Control and List Management
 
 ## 📄 Description
 This project is a command-line application that allows store owners to record and summarize their daily sales. It shows product names, quantities, subtotals, and the total revenue of the day — all from the terminal, without external dependencies.
